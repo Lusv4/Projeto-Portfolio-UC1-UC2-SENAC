@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio - Home</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body header div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header: navegação principal -->
+  <header>
+    <div class="container">
+      <div class="titulo">Guilherme Lusvardi</div>
+      <nav class="nav-desktop">
+        <a href="index.html" class="active">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="apresentacao.html">Apresentação</a>
+        <a href="contato.html">Contato</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+      <!-- Criando um checkbox oculto para o menu hamburguer -->
+      <!-- ID é dar um nome ao elemento -->
+      <input type="checkbox" id="menu-escondido" class="menu-escondido">
+      <!-- Desenho o hamburguer -->
+      <label for="menu-escondido" class="hamburguer">
+        <span class="linha linha1"></span>
+        <span class="linha linha2"></span>
+        <span class="linha linha3"></span>
+      </label>
+      <ul class="menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="projetos.html">Projetos</a>
+        </li>
+        <li>
+          <a href="apresentacao.html">Apresentação</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
+        <li>
+          <a href="privacidade.html">Privacidade</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero: destaque inicial -->
+    <section class="hero">
+      <h1>Olá! — Eu sou Guilherme</h1>
+      <p> Apaixonado por capturar momentos autênticos e explorar a beleza em diferentes ambientes.</p>
+      <p><a class="btn" href="contato.html">Entrar em contato</a></p>
+    </section>
+
+    <!-- Sobre -->
+    <section>
+      <h2 class="section-title">Sobre mim</h2>
+      <p>Sou fotógrafo com paixão em contar histórias através das imagens. Busco capturar momentos autênticos e emoções
+        genuínas, explorando diferentes ambientes e perspectivas para criar fotos que transmitam sensibilidade, beleza e
+        significado. Cada clique é pensado para revelar detalhes únicos e eternizar lembranças especiais.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Guilherme Lusvardi</p>
+    </div>
+  </footer>
+</body>
+
+</html>

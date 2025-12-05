@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato - Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body header div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header: navegação principal -->
+  <header>
+    <div class="container">
+      <div class="brand">Guilherme Lusvardi</div>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="apresentacao.html">Apresentação</a>
+        <a href="contato.html" class="active">Contato</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+      <!-- Criando um checkbox oculto para o menu hamburguer -->
+      <!-- ID é dar um nome ao elemento -->
+      <input type="checkbox" id="menu-escondido" class="menu-escondido">
+      <!-- Desenho o hamburguer -->
+      <label for="menu-escondido" class="hamburguer">
+        <span class="linha linha1"></span>
+        <span class="linha linha2"></span>
+        <span class="linha linha3"></span>
+      </label>
+      <ul class="menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="projetos.html">Projetos</a>
+        </li>
+        <li>
+          <a href="apresentacao.html">Apresentação</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
+        <li>
+          <a href="privacidade.html">Privacidade</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+  <main class="container">
+    <section>
+      <h2 id="contato-title" class="section-title">Contato</h2>
+      <p>Preencha o formulário abaixo para enviar uma mensagem.</p>
+
+      <form action="#" novalidate>
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="seu@exemplo.com" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+    <script>
+        document.querySelector('form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            alert("Formulario foi finalizado!");
+        })
+    </script>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Guilherme Lusvardi</p>
+    </div>
+  </footer>
+</body>
+
+</html>

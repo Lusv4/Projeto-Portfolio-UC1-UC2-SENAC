@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apresentação Pessoal</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body header div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    h3 {
+      margin-top: 12px;
+    }
+
+    h2 {
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header: navegação principal -->
+  <header>
+    <div class="container">
+      <div class="brand">Guilherme Lusvardi</div>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="apresentacao.html" class="active">Apresentação</a>
+        <a href="contato.html">Contato</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+      <!-- Criando um checkbox oculto para o menu hamburguer -->
+      <!-- ID é dar um nome ao elemento -->
+      <input type="checkbox" id="menu-escondido" class="menu-escondido">
+      <!-- Desenho o hamburguer -->
+      <label for="menu-escondido" class="hamburguer">
+        <span class="linha linha1"></span>
+        <span class="linha linha2"></span>
+        <span class="linha linha3"></span>
+      </label>
+      <ul class="menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="projetos.html">Projetos</a>
+        </li>
+        <li>
+          <a href="apresentacao.html">Apresentação</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
+        <li>
+          <a href="privacidade.html">Privacidade</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2 class="section-title">Apresentação Pessoal</h2>
+      <p>Meu nome é Guilherme, tenho interesse na area da programação. Este portfólio foi
+        criado como atividade das unidades curriculares UC1 e UC2, com foco em design, estrutura e boas práticas de
+        desenvolvimento de front-end.</p>
+    </section>
+    <br>
+
+    <section>
+      <h2>Contribuição no Projeto Integrador</h2>
+      <p>Na elaboração deste trabalho, contribui com:</p>
+      <h3>1. Planejamento e Estrutura</h3>
+      <p>Defini a arquitetura do projeto, criando a estrutura de navegação e organizando os arquivos HTML. Estabeleci a
+        paleta de cores minimalista e a tipografia que seria utilizada em todo o projeto.</p>
+    </section>
+
+    <section>
+      <h3>2. Design Responsivo</h3>
+      <p>Implementei o design responsivo, garantindo que todas as páginas se adaptassem perfeitamente a
+        diferentes tamanhos de tela, desde smartphones até desktops.</p>
+    </section>
+
+    <section>
+      <h3>3. Planejamento e Estrutura</h3>
+      <p>Realizei testes de usabilidade em diferentes dispositivos, otimizei o código para melhor performance e garanti
+        que todos os links de navegação funcionassem corretamente entre as páginas.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Guilherme Lusvardi</p>
+    </div>
+  </footer>
+</body>
+
+</html>

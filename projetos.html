@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projetos - Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body header div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header: navegação principal -->
+  <header>
+    <div class="container">
+      <div class="brand">Guilherme Lusvardi</div>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="projetos.html" class="active">Projetos</a>
+        <a href="apresentacao.html">Apresentação</a>
+        <a href="contato.html">Contato</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+      <!-- Criando um checkbox oculto para o menu hamburguer -->
+      <!-- ID é dar um nome ao elemento -->
+      <input type="checkbox" id="menu-escondido" class="menu-escondido">
+      <!-- Desenho o hamburguer -->
+      <label for="menu-escondido" class="hamburguer">
+        <span class="linha linha1"></span>
+        <span class="linha linha2"></span>
+        <span class="linha linha3"></span>
+      </label>
+      <ul class="menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="projetos.html">Projetos</a>
+        </li>
+        <li>
+          <a href="apresentacao.html">Apresentação</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
+        <li>
+          <a href="privacidade.html">Privacidade</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+  <br>
+  <h2>Meus Projetos</h2>
+
+  <main class="controle">
+
+    <div class="projeto">
+      <img src="img/cute blonde.jpg" alt="Cute Blonde" width="100%" height="402px">
+      <h3>Cute Blonde</h3>
+      <p>Uma bela moça fazendo seu trabalho como modelo, em uma paisagem não tão bonita, com parede de cimento e uma
+        janela aparentemente abandonada, contudo destacando mais ainda sua beleza como uma modelo.</p>
+      <a href="#">Saiba mais</a>
+    </div>
+
+    <div class="projeto">
+      <img src="./img/Street Style.jpg" alt="Street Style" width="100%" height="402px">
+      <h3>Street Style</h3>
+      <p>Ensaio fotográfico urbano, trazendo autenticidade em meio às ruas da cidade,
+        destacando moda casual.</p>
+      <a href="#">Saiba mais</a>
+    </div>
+
+    <div class="projeto">
+      <img class="projeto__img" src="./img/Golden Hour.jpg" alt="Golden Hour" width="100%"
+        height="402px">
+      <h3>Golden Hour</h3>
+      <p>Sessão de fotos ao pôr do sol, explorando a luz dourada e criando composições que valorizam o ambiente natural
+        e a beleza do momento.</p>
+      <a href="#">Saiba mais</a>
+    </div>
+  </main>
+
+
+
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Guilherme Lusvardi</p>
+    </div>
+  </footer>
+</body>
+
+</html>
